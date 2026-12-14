@@ -1,0 +1,63 @@
+DARK = {
+    "bg_textfield": "#171B2B",
+    "borderside_texfield_default": "#292F45",
+    "borderside_texfield_focused": "#8B7CFF",
+    "cursor_textfield": "#A99EFF",
+    "bg_button": "#8B7CFF",
+    "bg_panel": "#101421",
+    "border_panel": "#252B40",
+    "icon_container": "#292F45",
+    "icon": "#A99EFF",
+    "subtitle": "#9299AE",
+    "bg": "#0B0E17",
+    "bg_navigation": "#101421",
+    "indicator": "#282344",
+    "gradient": ["#111729", "#0B0E17", "#171126"],
+    "month_text": "#A99EFF",
+    "icon_preview": "#C5C8D5",
+    "fill_dropdown": "#171B2B",
+    "bg_dropdown": "#292F45",
+    "vertical_line": "#393451",
+    "horizontal_line": "#252B40",
+    "bg_form": "#101421",
+    "border_form": "#252B40",
+    "button_borderside": "#393F55",
+    "button": "#C5C8D5",
+    "text": "#FFFFFF",
+    "button_text": "#FFFFFF",
+}
+
+LIGHT = {
+    "bg_textfield": "#FFFFFF",
+    "borderside_texfield_default": "#717379",
+    "borderside_texfield_focused": "#7C6AF0",
+    "cursor_textfield": "#6F5FEA",
+    "bg_button": "#7563E8",
+    "bg_panel": "#FFFFFF",
+    "border_panel": "#E1E4EC",
+    "icon_container": "#EEEAFB",
+    "icon": "#6F5FEA",
+    "subtitle": "#4A4E56",
+    "bg": "#F5F6FA",
+    "bg_navigation": "#FFFFFF",
+    "indicator": "#EEE9FF",
+    "gradient": ["#F8F9FC", "#F0F1F8", "#F5F2FF"],
+    "month_text": "#6F5FEA",
+    "icon_preview": "#667085",
+    "fill_dropdown": "#FFFFFF",
+    "bg_dropdown": "#F1F2F7",
+    "vertical_line": "#3E3E41",
+    "horizontal_line": "#E3E5EB",
+    "bg_form": "#FFFFFF",
+    "border_form": "#E1E4EC",
+    "button_borderside": "#C7CBD7",
+    "button": "#3B4050",
+    "text": "#20212A",
+    "button_text": "#FFFFFF",
+}
+
+COLORS = DARK.copy()
+
+def set_colors(is_dark):
+    COLORS.clear()
+    COLORS.update(DARK if is_dark else LIGHT)
