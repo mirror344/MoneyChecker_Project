@@ -1,5 +1,4 @@
 import flet as ft
-import flet_shadcn_ui as shad 
 from reportsForm import ReportsForm
 from colors import COLORS
 class ReportsPage:

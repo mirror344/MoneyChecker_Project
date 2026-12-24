@@ -1,6 +1,5 @@
 import flet as ft
-from datetime import datetime, timedelta
-import locale
+from datetime import datetime
 import sqlite3
 import flet_shadcn_ui as shad
 from colors import COLORS
